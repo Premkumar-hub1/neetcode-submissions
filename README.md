@@ -48,8 +48,8 @@ This repository is connected to **NeetCode GitHub Sync**.
 ## 🔗 Let's Connect
 
 - [GitHub Profile](https://github.com/Premkumar-hub1)
-- [NeetCode](https://neetcode.io/)
-- [LeetCode](https://leetcode.com/)
+- [NeetCode]([https://neetcode.io/](https://neetcode.io/user/FluidLapras918))
+- [LeetCode]([https://leetcode.com/](https://leetcode.com/u/Astroprem/))
 
 ---
 
